@@ -21,7 +21,7 @@ The implementation currently includes:
 
 ---
 
-## Correct repository structure
+## Repository structure
 
 ```text
 .
@@ -102,7 +102,7 @@ Intermediate artifacts written by the pipeline include:
 
 ---
 
-## Execution pipeline (correct script names)
+## Execution pipeline
 
 Run from the repository root.
 
