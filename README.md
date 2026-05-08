@@ -3,7 +3,6 @@ This repo contains the codebase for the project details for the course Computati
 
 **Authors:** Nikhil Sivakumar & Soham Chatterjee  
 **Institution:** International Institute of Information Technology (IIIT), Hyderabad  
-**Domain:** Computational Psycholinguistics
 
 ---
 
@@ -26,12 +25,10 @@ The implementation currently includes:
 ```text
 .
 ├── README.md
-├── api.txt
 ├── data/
 │   ├── fMRI-primary/
 │   ├── rsa-validate/
 │   └── prag_mega_plus_exps/
-├── myenv/
 └── src/
 	├── phase1-zeroshotllm/
 	│   ├── pipeline.py
